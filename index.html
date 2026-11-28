@@ -9,7 +9,7 @@
           content="width=device-width, initial-scale=1">
 
     <meta name="description"
-          content="Chitos Coin (CHTC) on BNB Smart Chain. Explore tokenomics, AI utility, vesting schedules and on-chain transparency.">
+          content="Chitos Coin (CHTC) on BNB Smart Chain. Explore tokenomics, AI utility, vesting schedules, PancakeSwap V2 trading and on-chain transparency.">
 
     <meta name="theme-color" content="#091321">
 
@@ -701,6 +701,7 @@
 
         <div class="nav-links">
 
+            <a href="#trading">Trading</a>
             <a href="#tokenomics">Tokenomics</a>
 
             <a href="#utility">Utility</a>
@@ -735,7 +736,7 @@
 
                 <span class="status-dot"></span>
 
-                MAINNET DEPLOYED
+                MAINNET DEPLOYED · DEX POOL LIVE
 
             </div>
 
@@ -762,13 +763,14 @@
 
             </p>
 
+            <a class="btn" href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0x5ab5c557c2eb29fc1c3642b31345049f0dc31208" target="_blank" rel="noopener noreferrer">Trade on PancakeSwap ↗</a>
             <a class="btn" href="Chitos_Coin_Whitepaper_V1.0.pdf">
 
                  Mainnet Whitepaper V1.0 (PDF)
 
             </a>
 <p>
-    Document version: Mainnet V1.0<br>
+    Document version: Mainnet V1.0 (pre-DEX launch record)<br>
     Published: 28 November 2026<br>
     Network: BNB Smart Chain Mainnet (Chain ID 56)
 </p>
@@ -795,7 +797,7 @@
                 Mainnet deployment and initial token
                 distribution are complete.
 
-                Public trading has not launched.
+                A CHTC/WBNB pool has been created on PancakeSwap V2. Initial liquidity is very limited.
 
                 AI Hub is available in private beta.
 
@@ -811,6 +813,39 @@
         <!-- =====================================
              TOKENOMICS
              ===================================== -->
+
+        
+        <section id="trading">
+            <div class="tag">DECENTRALIZED EXCHANGE · BNB CHAIN</div>
+            <h2>CHTC Trading & Liquidity</h2>
+            <p>The CHTC/WBNB pool was created on PancakeSwap V2 on November 28, 2026, at block 136237008. The figures below are the initial transaction snapshot, not live reserves, price or market capitalization.</p>
+            <div class="grid">
+                <div class="stat"><strong>100,000</strong><span>Initial CHTC reserve</span></div>
+                <div class="stat"><strong>0.001 BNB</strong><span>Initial WBNB reserve</span></div>
+                <div class="stat"><strong>0.00000001</strong><span>Initial BNB per CHTC (reserve ratio)</span></div>
+                <div class="stat"><strong>2 of 3</strong><span>LP recipient multisig threshold</span></div>
+            </div>
+            <div class="panel">
+                <h3>Trade CHTC on PancakeSwap</h3>
+                <p>Open the external PancakeSwap interface with CHTC selected. Verify the token address and network before connecting a wallet. Review the actual route, quote, fees, price impact and minimum received before approving any transaction.</p>
+                <a class="btn" href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0x5ab5c557c2eb29fc1c3642b31345049f0dc31208" target="_blank" rel="noopener noreferrer">Open PancakeSwap ↗</a>
+                <a class="btn btn-outline" href="https://bscscan.com/address/0x7b3d06bF0Fc7EA745403af067fCd61DD346272A1" target="_blank" rel="noopener noreferrer">Inspect Trading Pair ↗</a>
+                <p class="notice">Extremely low initial liquidity: even small trades can move the price significantly. Quotes may be unavailable or change rapidly. Loss of the entire traded amount is possible. No guaranteed price, return, exchange listing or liquidity availability. This website does not connect wallets or execute trades.</p>
+            </div>
+            <div class="panel">
+                <h3>PancakeSwap V2 Contract Directory</h3>
+                <p class="small">CHTC/WBNB pair contract</p>
+                <code class="address">0x7b3d06bF0Fc7EA745403af067fCd61DD346272A1</code>
+                <div class="actions"><button class="small-btn" type="button" data-copy="0x7b3d06bF0Fc7EA745403af067fCd61DD346272A1">Copy Pair Address</button><a class="small-btn" href="https://bscscan.com/address/0x7b3d06bF0Fc7EA745403af067fCd61DD346272A1" target="_blank" rel="noopener noreferrer">View Pair ↗</a></div>
+                <p class="small">PancakeSwap V2 Router</p><code class="address">0x10ED43C718714eb63d5aA57B78B54704E256024E</code>
+                <p class="small">PancakeSwap V2 Factory</p><code class="address">0xca143ce32fe78f1f7019d7d551a6402fc5350c73</code>
+                <p class="small">WBNB</p><code class="address">0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c</code>
+                <p class="small">Initial LP recipient — Liquidity Safe</p><code class="address">0x41C889c86E3030C112cF21D9Ecb3846166Fe094F</code>
+                <div class="actions"><a class="small-btn" href="https://bscscan.com/address/0x41C889c86E3030C112cF21D9Ecb3846166Fe094F" target="_blank" rel="noopener noreferrer">View LP Custody ↗</a><a class="small-btn" href="https://bscscan.com/tx/0x3c7733409d34c6e30bdfa7cdfae9d89db74a8ebbd653e4f2e899a4805c2b2c2f" target="_blank" rel="noopener noreferrer">View Liquidity Transaction ↗</a></div>
+                <p class="small">Initial LP minted to the Safe: 9.999999999999999 CHTC/WBNB LP tokens (18 decimals). An additional 1000 raw LP units were permanently assigned to the zero address by the pair. The Safe-held LP is not time-locked or burned; authorized signers can remove liquidity. Current LP holdings have not been independently checked.</p>
+                <p class="small">The initial distribution dashboard below remains a historical record before the 100,000 CHTC liquidity transfer. The original allocation schedule is unchanged.</p>
+            </div>
+        </section>
 
         <section id="tokenomics">
 
@@ -1376,14 +1411,14 @@
                         Public transparency dashboard,
                         updated project documentation,
                         security and legal review,
-                        and evaluation of DEX liquidity.
+                        and initial PancakeSwap V2 liquidity.
 
                     </p>
 
                     <p class="small">
 
                         In development.
-                        Public trading not launched.
+                        PancakeSwap V2 pool created; liquidity expansion and security review remain open.
 
                     </p>
 
@@ -1614,7 +1649,7 @@
 
                     <strong>13</strong>
 
-                    <span>Deployed contracts</span>
+                    <span>Original project contracts (excludes DEX pair)</span>
 
                 </div>
 
@@ -1717,9 +1752,9 @@
 
                     <li>
 
-                        <span class="status-pending">○</span>
+                        <span class="status-ok">✓</span>
 
-                        Public trading not launched
+                        PancakeSwap V2 CHTC/WBNB pool created
 
                     </li>
 
@@ -1781,7 +1816,7 @@
             <div>
 
                 <a class="btn btn-outline"
-                   href="whitepaper.pdf">
+                   href="Chitos_Coin_Whitepaper_V1.0.pdf">
 
                     Read Whitepaper
 
@@ -2450,7 +2485,7 @@
 
             <p class="notice">
 
-                No public trading or presale.
+                No presale has been conducted. A permissionless DEX pool exists; beware of impersonation and extreme price impact.
 
                 Never send funds or disclose wallet
                 credentials to anyone claiming
@@ -2479,7 +2514,7 @@
 
         <p>
 
-            Mainnet V1.1 — Transparency Edition
+            Mainnet V1.1 — Trading & Transparency Edition
 
             <br>
 
@@ -2488,8 +2523,9 @@
         </p>
 
         <div class="footer-links">
+            <a href="#trading">Trading & Liquidity</a>
 
-            <a href="whitepaper.pdf">
+            <a href="Chitos_Coin_Whitepaper_V1.0.pdf">
 
                 Whitepaper
 
