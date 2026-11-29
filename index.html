@@ -22,7 +22,7 @@
     <style>
 
         /* =========================================
-           CHITOS COIN MAINNET V1.3
+           CHITOS COIN MAINNET V1.4
            GLOBAL DESIGN SYSTEM
            ========================================= */
 
@@ -737,7 +737,7 @@
 
                 <span class="status-dot"></span>
 
-                MAINNET DEPLOYED · DEX POOL LIVE · MARKET TRACKING INDEXED
+                MAINNET DEPLOYED · DEX POOL LIVE · LIQUIDITY EXPANDED · MARKET TRACKING INDEXED
 
             </div>
 
@@ -773,7 +773,7 @@
 
             </a>
 <p>
-    Website version: Mainnet V1.3 (market tracking edition)<br>
+    Website version: Mainnet V1.4 (liquidity expansion edition)<br>
     Document version: Mainnet V1.2 (security status update)<br>
     Updated: 29 November 2026<br>
     Network: BNB Smart Chain Mainnet (Chain ID 56)
@@ -801,7 +801,7 @@
                 Mainnet deployment and initial token
                 distribution are complete.
 
-                A CHTC/WBNB pool has been created on PancakeSwap V2. Initial liquidity is very limited.
+                The CHTC/WBNB pool on PancakeSwap V2 received additional liquidity on November 29, 2026. Liquidity remains extremely limited.
 
                 AI Hub is available in private beta.
 
@@ -830,11 +830,30 @@
                 <div class="stat"><strong>2 of 3</strong><span>LP recipient multisig threshold</span></div>
             </div>
             <div class="panel">
+                <div class="tag">HISTORICAL ON-CHAIN SNAPSHOT · NOVEMBER 29, 2026</div>
+                <h3>First Liquidity Expansion</h3>
+                <p>At block 136369836 (05:53:29 UTC), the Liquidity Safe successfully executed a two-signature batch to add CHTC and BNB to the existing PancakeSwap V2 pool. The figures below are from the supplied transaction receipt, not live balances.</p>
+                <div class="grid">
+                    <div class="stat"><strong>767,919.9693</strong><span>CHTC added</span></div>
+                    <div class="stat"><strong>0.008 BNB</strong><span>BNB supplied (1 wei refunded)</span></div>
+                    <div class="stat"><strong>865,896.9642</strong><span>CHTC reserve after expansion</span></div>
+                    <div class="stat"><strong>0.0090207001</strong><span>WBNB reserve after expansion</span></div>
+                </div>
+                <h3 style="margin-top:24px">Liquidity Expansion History</h3>
+                <div class="scroll"><table><thead><tr><th>Date (UTC)</th><th>Event</th><th>CHTC added</th><th>WBNB added</th><th>Block</th></tr></thead><tbody>
+                    <tr><td>28 Nov 2026</td><td>Initial pool</td><td>100,000</td><td>0.001</td><td>136237008</td></tr>
+                    <tr><td>29 Nov 2026</td><td>First expansion</td><td>767,919.969277656271701152</td><td>0.007999999999999999</td><td>136369836</td></tr>
+                </tbody></table></div>
+                <p>LP minted to the Liquidity Safe: 78.378221986307579132 LP tokens. A separate 0.000081991674928527 LP mint to another address is also recorded in the receipt. The project LP remains under multisig custody, not time-locked or burned. Current LP balances are not independently checked.</p>
+                <div class="actions"><a class="small-btn" href="https://bscscan.com/tx/0x6c5fe20ddabebd605214f792469c637f976e8408b5f16dfcf4a2dfc84e36ed6c" target="_blank" rel="noopener noreferrer">View Expansion Receipt ↗</a><a class="small-btn" href="https://bscscan.com/block/136369836" target="_blank" rel="noopener noreferrer">View Expansion Block ↗</a></div>
+                <p class="notice">The pool remains extremely small. Additional liquidity does not guarantee price stability, trading demand, security or future exchange listings. Authorized Safe signers can remove project liquidity.</p>
+            </div>
+            <div class="panel">
                 <h3>Trade CHTC on PancakeSwap</h3>
                 <p>Open the external PancakeSwap interface with CHTC selected. Verify the token address and network before connecting a wallet. Review the actual route, quote, fees, price impact and minimum received before approving any transaction.</p>
                 <a class="btn" href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0x5ab5c557c2eb29fc1c3642b31345049f0dc31208" target="_blank" rel="noopener noreferrer">Open PancakeSwap ↗</a>
                 <a class="btn btn-outline" href="https://bscscan.com/address/0x7b3d06bF0Fc7EA745403af067fCd61DD346272A1" target="_blank" rel="noopener noreferrer">Inspect Trading Pair ↗</a>
-                <p class="notice">Extremely low initial liquidity: even small trades can move the price significantly. Quotes may be unavailable or change rapidly. Loss of the entire traded amount is possible. No guaranteed price, return, exchange listing or liquidity availability. This website does not connect wallets or execute trades.</p>
+                <p class="notice">Extremely low liquidity: even small trades can move the price significantly. Quotes may be unavailable or change rapidly. Loss of the entire traded amount is possible. No guaranteed price, return, exchange listing or liquidity availability. This website does not connect wallets or execute trades.</p>
             </div>
             <div class="panel">
                 <h3>PancakeSwap V2 Contract Directory</h3>
@@ -844,10 +863,10 @@
                 <p class="small">PancakeSwap V2 Router</p><code class="address">0x10ED43C718714eb63d5aA57B78B54704E256024E</code>
                 <p class="small">PancakeSwap V2 Factory</p><code class="address">0xca143ce32fe78f1f7019d7d551a6402fc5350c73</code>
                 <p class="small">WBNB</p><code class="address">0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c</code>
-                <p class="small">Initial LP recipient — Liquidity Safe</p><code class="address">0x41C889c86E3030C112cF21D9Ecb3846166Fe094F</code>
+                <p class="small">Project LP recipient — Liquidity Safe</p><code class="address">0x41C889c86E3030C112cF21D9Ecb3846166Fe094F</code>
                 <div class="actions"><a class="small-btn" href="https://bscscan.com/address/0x41C889c86E3030C112cF21D9Ecb3846166Fe094F" target="_blank" rel="noopener noreferrer">View LP Custody ↗</a><a class="small-btn" href="https://bscscan.com/tx/0x3c7733409d34c6e30bdfa7cdfae9d89db74a8ebbd653e4f2e899a4805c2b2c2f" target="_blank" rel="noopener noreferrer">View Liquidity Transaction ↗</a></div>
                 <p class="small">Initial LP minted to the Safe: 9.999999999999999 CHTC/WBNB LP tokens (18 decimals). An additional 1000 raw LP units were permanently assigned to the zero address by the pair. The Safe-held LP is not time-locked or burned; authorized signers can remove liquidity. Current LP holdings have not been independently checked.</p>
-                <p class="small">The initial distribution dashboard below remains a historical record before the 100,000 CHTC liquidity transfer. The original allocation schedule is unchanged.</p>
+                <p class="small">The initial distribution dashboard below remains a historical record before the initial and subsequent liquidity transfers. The original allocation schedule is unchanged.</p>
             </div>
         </section>
 
@@ -860,6 +879,12 @@
                 <div class="stat"><strong>Indexed</strong><span>GeckoTerminal</span></div>
                 <div class="stat"><strong>Verified</strong><span>Mainnet developer buy test</span></div>
                 <div class="stat"><strong>Verified</strong><span>Mainnet developer sell test</span></div>
+            </div>
+            <div class="panel">
+                <h3>Post-expansion Market Snapshot</h3>
+                <p class="small">Observed November 29, 2026, approximately 12:57–12:59 UTC+7, from supplied screenshots. Not a live feed.</p>
+                <div class="scroll"><table><thead><tr><th>Metric</th><th>DEX Screener</th><th>GeckoTerminal</th></tr></thead><tbody><tr><td>Displayed liquidity</td><td>$9</td><td>$10</td></tr><tr><td>Displayed CHTC price</td><td>$0.000005774</td><td>$0.000005773</td></tr><tr><td>24-hour trades</td><td>4 (3 buys / 1 sell)</td><td>4 (3 buys / 1 sell)</td></tr><tr><td>Reported holders</td><td>13</td><td>14</td></tr><tr><td>Low liquidity warning</td><td>Present</td><td>Present</td></tr></tbody></table></div>
+                <p class="small">GeckoTerminal displayed a score of 21. Tracker values may differ due to indexing and rounding. Holder counts do not establish unique investors; displayed prices do not establish realizable token value.</p>
             </div>
             <div class="panel">
                 <h3>View external market charts</h3>
@@ -1447,7 +1472,7 @@
                     <p class="small">
 
                         In development.
-                        PancakeSwap V2 pool created; liquidity expansion remains open; internal security review closed within the approved scope.
+                        PancakeSwap V2 pool created and first liquidity expansion completed on November 29, 2026; further liquidity development remains open; internal security review closed within the approved scope.
 
                     </p>
 
@@ -1763,19 +1788,17 @@
 
                     <li>
 
-                        <span class="status-ok">✓</span>
+                        <span class="status-pending">—</span>
 
-                        Additional explorer verification
-                        completed
+                        Additional explorer verification waived, not completed
 
                     </li>
 
                     <li>
 
-                        <span class="status-ok">✓</span>
+                        <span class="status-pending">—</span>
 
-                        Independent security audit
-                        completed
+                        Independent security audit not completed
 
                     </li>
 
@@ -2543,7 +2566,7 @@
 
         <p>
 
-            Mainnet V1.3 — Market Tracking Edition
+            Mainnet V1.4 — Liquidity Expansion Edition
 
             <br>
 
