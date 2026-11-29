@@ -22,7 +22,7 @@
     <style>
 
         /* =========================================
-           CHITOS COIN MAINNET V1.2
+           CHITOS COIN MAINNET V1.3
            GLOBAL DESIGN SYSTEM
            ========================================= */
 
@@ -702,6 +702,7 @@
         <div class="nav-links">
 
             <a href="#trading">Trading</a>
+            <a href="#market-tracking">Market Tracking</a>
             <a href="#tokenomics">Tokenomics</a>
 
             <a href="#utility">Utility</a>
@@ -736,7 +737,7 @@
 
                 <span class="status-dot"></span>
 
-                MAINNET DEPLOYED · DEX POOL LIVE
+                MAINNET DEPLOYED · DEX POOL LIVE · MARKET TRACKING INDEXED
 
             </div>
 
@@ -764,12 +765,15 @@
             </p>
 
             <a class="btn" href="https://pancakeswap.finance/swap?chain=bsc&inputCurrency=BNB&outputCurrency=0x5ab5c557c2eb29fc1c3642b31345049f0dc31208" target="_blank" rel="noopener noreferrer">Trade on PancakeSwap ↗</a>
+            <a class="btn btn-outline" href="https://dexscreener.com/bsc/0x7b3d06bf0fc7ea745403af067fcd61dd346272a1" target="_blank" rel="noopener noreferrer">View on DEX Screener ↗</a>
+                <a class="btn btn-outline" href="https://www.geckoterminal.com/bsc/pools/0x7b3d06bf0fc7ea745403af067fcd61dd346272a1" target="_blank" rel="noopener noreferrer">View on GeckoTerminal ↗</a>
             <a class="btn" href="whitepaper.pdf">
 
                  Mainnet Whitepaper V1.2 (PDF)
 
             </a>
 <p>
+    Website version: Mainnet V1.3 (market tracking edition)<br>
     Document version: Mainnet V1.2 (security status update)<br>
     Updated: 29 November 2026<br>
     Network: BNB Smart Chain Mainnet (Chain ID 56)
@@ -803,7 +807,8 @@
 
                 Token payment and redemption are not enabled.
 
-               
+                No independent security audit has been
+                completed.
 
             </p>
 
@@ -843,6 +848,33 @@
                 <div class="actions"><a class="small-btn" href="https://bscscan.com/address/0x41C889c86E3030C112cF21D9Ecb3846166Fe094F" target="_blank" rel="noopener noreferrer">View LP Custody ↗</a><a class="small-btn" href="https://bscscan.com/tx/0x3c7733409d34c6e30bdfa7cdfae9d89db74a8ebbd653e4f2e899a4805c2b2c2f" target="_blank" rel="noopener noreferrer">View Liquidity Transaction ↗</a></div>
                 <p class="small">Initial LP minted to the Safe: 9.999999999999999 CHTC/WBNB LP tokens (18 decimals). An additional 1000 raw LP units were permanently assigned to the zero address by the pair. The Safe-held LP is not time-locked or burned; authorized signers can remove liquidity. Current LP holdings have not been independently checked.</p>
                 <p class="small">The initial distribution dashboard below remains a historical record before the 100,000 CHTC liquidity transfer. The original allocation schedule is unchanged.</p>
+            </div>
+        </section>
+
+        <section id="market-tracking">
+            <div class="tag">PUBLIC MARKET DATA · BNB SMART CHAIN</div>
+            <h2>CHTC Market Tracking</h2>
+            <p>CHTC/WBNB on PancakeSwap V2 was observed indexed on DEX Screener and GeckoTerminal on November 29, 2026, based on project verification screenshots. Developer Mainnet buy and sell tests succeeded according to the supplied BscScan receipts.</p>
+            <div class="grid">
+                <div class="stat"><strong>Indexed</strong><span>DEX Screener</span></div>
+                <div class="stat"><strong>Indexed</strong><span>GeckoTerminal</span></div>
+                <div class="stat"><strong>Verified</strong><span>Mainnet developer buy test</span></div>
+                <div class="stat"><strong>Verified</strong><span>Mainnet developer sell test</span></div>
+            </div>
+            <div class="panel">
+                <h3>View external market charts</h3>
+                <p>Open the CHTC/WBNB pair on independent market tracking platforms to view available price, trades, liquidity and holder data.</p>
+                <a class="btn btn-outline" href="https://dexscreener.com/bsc/0x7b3d06bf0fc7ea745403af067fcd61dd346272a1" target="_blank" rel="noopener noreferrer">View on DEX Screener ↗</a>
+                <a class="btn btn-outline" href="https://www.geckoterminal.com/bsc/pools/0x7b3d06bf0fc7ea745403af067fcd61dd346272a1" target="_blank" rel="noopener noreferrer">View on GeckoTerminal ↗</a>
+                <p class="small">Official pair address</p><code class="address">0x7b3d06bF0Fc7EA745403af067fCd61DD346272A1</code>
+                <div class="actions"><button class="small-btn" type="button" data-copy="0x7b3d06bF0Fc7EA745403af067fCd61DD346272A1">Copy Pair Address</button><a class="small-btn" href="https://bscscan.com/address/0x7b3d06bf0fc7ea745403af067fcd61dd346272a1" target="_blank" rel="noopener noreferrer">Verify Pair on BscScan ↗</a></div>
+            </div>
+            <div class="panel">
+                <h3>Mainnet Buy &amp; Sell Verification</h3>
+                <p>November 28, 2026: developer test buy of approximately 99.650598 CHTC using 0.000001 BNB (block 136264319), followed by a successful sale of 10 CHTC (block 136264961).</p>
+                <a class="btn btn-outline" href="https://bscscan.com/tx/0x172ed0f93a4910506997df6eccc82bff45ac0b79386127b729afbe05dc0daf93" target="_blank" rel="noopener noreferrer">View Buy Receipt ↗</a>
+                <a class="btn btn-outline" href="https://bscscan.com/tx/0x314bd85e67c6cce22b41b4088861e87200b4fa82c1245d3915205b39426d1f79" target="_blank" rel="noopener noreferrer">View Sell Receipt ↗</a>
+                <p class="notice">Market indexing is not an endorsement, security audit or centralized exchange listing. Liquidity is extremely low; price impact and loss can be substantial. Historical successful trades do not guarantee future execution. External market data may be delayed or unavailable. No live price feed is embedded on this website.</p>
             </div>
         </section>
 
@@ -1310,7 +1342,16 @@
 
             <p class="notice">
 
+                Source code verification is not a security
+                audit.
 
+                No independent audit has been completed.
+
+                Shared-device signer storage creates
+                correlated compromise risk.
+
+                Independent devices or hardware wallets
+                are recommended for production custody.
 
             </p>
 
@@ -1722,19 +1763,19 @@
 
                     <li>
 
-                        <span class="status-ok">✓</span>
+                        <span class="status-pending">○</span>
 
                         Additional explorer verification
-                        completed
+                        not completed for every contract
 
                     </li>
 
                     <li>
 
-                        <span class="status-ok">✓</span>
+                        <span class="status-pending">○</span>
 
                         Independent security audit
-                        
+                        not completed
 
                     </li>
 
@@ -2502,7 +2543,7 @@
 
         <p>
 
-            Mainnet V1.2 — Security Status Update
+            Mainnet V1.3 — Market Tracking Edition
 
             <br>
 
@@ -2512,6 +2553,7 @@
 
         <div class="footer-links">
             <a href="#trading">Trading & Liquidity</a>
+            <a href="#market-tracking">Market Tracking</a>
 
             <a href="whitepaper.pdf">
 
