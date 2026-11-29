@@ -1,10 +1,10 @@
-# Chitos Coin Mainnet Whitepaper V1.2
+# Chitos Coin Mainnet Whitepaper V1.3
 
 ## CHTC / WHITEPAPER
 
 ## Community culture. AI ambition.
 
-Version 1.2 | Security status update | 29 November 2026
+Version 1.3 | Liquidity Expansion Edition | 29 November 2026
 
 BNB Smart Chain | Chain ID 56 | BEP-20
 
@@ -12,7 +12,7 @@ BNB Smart Chain | Chain ID 56 | BEP-20
 | --- | --- | --- |
 | 1 billion CHTC | 950 million (95%) | 50 million (5%) |
 
-Mainnet deployment and initial distribution are reported complete. A public PancakeSwap V2 pool has been created; developer buy and sell tests succeeded according to supplied transaction receipts; independent public trading activity has not been verified. AI Hub is in private beta. No independent security audit has been completed. This document is informational, not an investment offer.
+Mainnet deployment and initial distribution are reported complete. A public PancakeSwap V2 pool has been created and expanded on 29 November 2026; developer buy and sell tests succeeded according to supplied transaction receipts; independent public trading activity has not been verified. AI Hub is in private beta. No independent security audit has been completed. This document is informational, not an investment offer.
 
 [Official project website](https://chinnakornh.github.io/chitos-coin/)
 
@@ -172,7 +172,44 @@ The initial pool uses 0.01% of initial CHTC issuance and 100,000 of the 30 milli
 
 LP tokens issued to the Safe are not time-locked or burned. Authorized Safe signers can remove liquidity or transfer LP tokens. The minimum LP assigned to the zero address is a protocol mechanism, not a project CHTC burn or a lock of the remaining LP. The existing liquidity vesting contract holds CHTC, not LP tokens. No commitment to maintain or increase liquidity is made.
 
-The initial pool is extremely small. Supplied interface screenshots show a quote of approximately 99.650598 CHTC for 0.000001 BNB and 49,937.421777 CHTC for 0.001 BNB, with a high-price-impact warning on the larger quote. These are historical indicative quotes, not executed swaps. Fees, price impact, slippage, arbitrage, MEV, liquidity removal and changing reserves can materially affect outcomes. A user may lose the entire traded amount. Verify the network, token address, route, minimum received and fees before any transaction. No trading volume, current reserves, live price or market capitalization is independently verified.
+The pool remains extremely small despite the first expansion. Supplied interface screenshots show a quote of approximately 99.650598 CHTC for 0.000001 BNB and 49,937.421777 CHTC for 0.001 BNB, with a high-price-impact warning on the larger quote. These are historical indicative quotes, not executed swaps. Fees, price impact, slippage, arbitrage, MEV, liquidity removal and changing reserves can materially affect outcomes. A user may lose the entire traded amount. Verify the network, token address, route, minimum received and fees before any transaction. No trading volume, current reserves, live price or market capitalization is independently verified.
+
+## 06B / First liquidity expansion and market tracking
+
+On 29 November 2026 at 05:53:29 UTC (12:53:29 UTC+7), the Liquidity Safe executed a two-signature batch on BNB Smart Chain at block 136369836. The supplied receipt and logs show Approval, Transfer, Deposit, Sync, Mint and ExecutionSuccess. The existing pair was used; no new CHTC issuance occurred.
+
+| Metric | Historical transaction snapshot |
+| --- | --- |
+| CHTC added | 767,919.969277656271701152 |
+| BNB supplied | 0.008 |
+| WBNB added | 0.007999999999999999 |
+| BNB refunded | 0.000000000000000001 (1 wei) |
+| CHTC reserve after expansion | 865,896.964177624736724580 |
+| WBNB reserve after expansion | 0.009020700060628770 |
+| LP minted to Liquidity Safe | 78.378221986307579132 |
+| Separate LP mint to another address | 0.000081991674928527 |
+
+The separate LP mint was to 0x0ED943Ce24BaEBf257488771759F9BF482C39706; its purpose is not independently verified here. Project LP is held under 2-of-3 multisig custody, not time-locked or burned. Current LP balances have not been independently checked.
+
+[Expansion transaction receipt](https://bscscan.com/tx/0x6c5fe20ddabebd605214f792469c637f976e8408b5f16dfcf4a2dfc84e36ed6c)
+
+[Expansion block 136369836](https://bscscan.com/block/136369836)
+
+| Market metric | DEX Screener | GeckoTerminal |
+| --- | --- | --- |
+| Snapshot time (UTC+7) | 29 Nov, 12:57 | 29 Nov, 12:59 |
+| Displayed liquidity | $9 | $10 |
+| Displayed CHTC price | $0.000005774 | $0.000005773 |
+| 24h swaps (buy / sell) | 4 (3 / 1) | 4 (3 / 1) |
+| Displayed holders | 13 | 14 |
+| Low liquidity warning | Yes | Yes |
+| GT Security Score | Not applicable | 21 |
+
+These are supplied screenshots, not live data or independently verified market statistics. Differences may reflect rounding or update timing. Additional buys appear from distinct addresses, but their independence and identity are unverified. Displayed market capitalization and FDV are not realizable cash values. The expansion does not establish market demand, safety, a price floor or listing eligibility. Very low liquidity continues to create substantial price impact and loss risk.
+
+[DEX Screener pair](https://dexscreener.com/bsc/0x7b3d06bf0fc7ea745403af067fcd61dd346272a1)
+
+[GeckoTerminal pool](https://www.geckoterminal.com/bsc/pools/0x7b3d06bf0fc7ea745403af067fcd61dd346272a1)
 
 ## 07 / Roadmap
 
@@ -180,7 +217,7 @@ The initial pool is extremely small. Supplied interface screenshots show a quote
 | --- | --- |
 | 1. Foundation | Core implementation completed; internal security review closed within the approved scope. |
 | 2. Mainnet | Deployment and initial distribution reported complete; additional explorer checks waived for this review; legal review remains. |
-| 3. Market readiness | Initial PancakeSwap V2 pool created and website swap integration deployed; liquidity remains extremely limited. Legal and custody review remain open. |
+| 3. Market readiness | PancakeSwap V2 pool created and expanded; DEX Screener and GeckoTerminal indexed; website V1.4 deployed; liquidity remains extremely limited. Legal and custody review remain open. |
 | 4. Ecosystem | Validate AI utility, improve beta controls, build community and transparent reporting. |
 | 5. Exchange applications | Evaluate eligibility for Binance Global and other exchanges; independent approval required. No listing guaranteed. |
 
@@ -195,6 +232,8 @@ This document is informational, not an offer, investment recommendation or promi
 Project decisions are initially coordinated by the project team; token voting is not implemented. Immutable token and vesting parameters cannot be changed after deployment. Safe owners and thresholds can be changed through authorized Safe transactions. Future utility and roadmap plans may change. Material changes, custody arrangements and known risks should be published with versioned updates.
 
 ## Official channels and document record
+
+V1.3 change record: added first liquidity expansion, receipt and market tracking snapshots; updated roadmap and liquidity risks. No independent live-chain verification or audit performed.
 
 V1.2 change record: recorded administrative closure of the internal security review, reported integrity results and developer buy/sell receipts. No independent audit or new verification performed.
 
