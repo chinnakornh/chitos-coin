@@ -22,7 +22,7 @@
     <style>
 
         /* =========================================
-           CHITOS COIN MAINNET V1.4
+           CHITOS COIN MAINNET V1.6
            GLOBAL DESIGN SYSTEM
            ========================================= */
 
@@ -704,6 +704,7 @@
             <a href="#trading">Trading</a>
             <a href="#market-tracking">Market Tracking</a>
             <a href="#tokenomics">Tokenomics</a>
+            <a href="#liquidity-security">Liquidity Security</a>
 
             <a href="#utility">Utility</a>
 
@@ -738,7 +739,7 @@
 
                 <span class="status-dot"></span>
 
-                MAINNET DEPLOYED · DEX POOL LIVE · LIQUIDITY EXPANDED · MARKET TRACKING INDEXED
+                MAINNET DEPLOYED · DEX POOL LIVE · LIQUIDITY EXPANDED · LP LOCK REPORTED · MARKET TRACKING INDEXED
 
             </div>
 
@@ -774,9 +775,9 @@
 
             </a>
 <p>
-    Website version: Mainnet V1.5 (exchange application status edition)<br>
+    Website version: Mainnet V1.6 (liquidity security &amp; transparency edition)<br>
     Document version: Mainnet V1.3 (liquidity expansion edition)<br>
-    Updated: 29 November 2026<br>
+    Updated: 30 November 2026<br>
     Network: BNB Smart Chain Mainnet (Chain ID 56)
 </p>
             <a class="btn btn-outline" href="#onchain">
@@ -845,9 +846,9 @@
                     <tr><td>28 Nov 2026</td><td>Initial pool</td><td>100,000</td><td>0.001</td><td>136237008</td></tr>
                     <tr><td>29 Nov 2026</td><td>First expansion</td><td>767,919.969277656271701152</td><td>0.007999999999999999</td><td>136369836</td></tr>
                 </tbody></table></div>
-                <p>LP minted to the Liquidity Safe: 78.378221986307579132 LP tokens. A separate 0.000081991674928527 LP mint to another address is also recorded in the receipt. The project LP remains under multisig custody, not time-locked or burned. Current LP balances are not independently checked.</p>
+                <p>LP minted to the Liquidity Safe: 78.378221986307579132 LP tokens. A separate 0.000081991674928527 LP mint to another address is also recorded in the receipt. At the time of this receipt, project LP was under multisig custody. See the subsequent project-reported lock update below.</p>
                 <div class="actions"><a class="small-btn" href="https://bscscan.com/tx/0x6c5fe20ddabebd605214f792469c637f976e8408b5f16dfcf4a2dfc84e36ed6c" target="_blank" rel="noopener noreferrer">View Expansion Receipt ↗</a><a class="small-btn" href="https://bscscan.com/block/136369836" target="_blank" rel="noopener noreferrer">View Expansion Block ↗</a></div>
-                <p class="notice">The pool remains extremely small. Additional liquidity does not guarantee price stability, trading demand, security or future exchange listings. Authorized Safe signers can remove project liquidity.</p>
+                <p class="notice">The pool remains extremely small. Additional liquidity does not guarantee price stability, trading demand, security or future exchange listings. Unlocked LP may be redeemed by its authorized holders.</p>
             </div>
             <div class="panel">
                 <h3>Trade CHTC on PancakeSwap</h3>
@@ -866,7 +867,7 @@
                 <p class="small">WBNB</p><code class="address">0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c</code>
                 <p class="small">Project LP recipient — Liquidity Safe</p><code class="address">0x41C889c86E3030C112cF21D9Ecb3846166Fe094F</code>
                 <div class="actions"><a class="small-btn" href="https://bscscan.com/address/0x41C889c86E3030C112cF21D9Ecb3846166Fe094F" target="_blank" rel="noopener noreferrer">View LP Custody ↗</a><a class="small-btn" href="https://bscscan.com/tx/0x3c7733409d34c6e30bdfa7cdfae9d89db74a8ebbd653e4f2e899a4805c2b2c2f" target="_blank" rel="noopener noreferrer">View Liquidity Transaction ↗</a></div>
-                <p class="small">Initial LP minted to the Safe: 9.999999999999999 CHTC/WBNB LP tokens (18 decimals). An additional 1000 raw LP units were permanently assigned to the zero address by the pair. The Safe-held LP is not time-locked or burned; authorized signers can remove liquidity. Current LP holdings have not been independently checked.</p>
+                <p class="small">Initial LP minted to the Safe: 9.999999999999999 CHTC/WBNB LP tokens (18 decimals). An additional 1000 raw LP units were permanently assigned to the zero address by the pair. This describes the initial mint, not current LP custody. See the liquidity security update for subsequent reported changes.</p>
                 <p class="small">The initial distribution dashboard below remains a historical record before the initial and subsequent liquidity transfers. The original allocation schedule is unchanged.</p>
             </div>
         </section>
@@ -1210,6 +1211,27 @@
              AI UTILITY AND SECURITY
              ===================================== -->
 
+        <section id="liquidity-security">
+            <div class="tag">LIQUIDITY SECURITY · PROJECT-REPORTED UPDATE · 30 NOVEMBER 2026</div>
+            <h2>Liquidity Lock &amp; Transparency</h2>
+            <p>The project reports a time-lock of CHTC/WBNB PancakeSwap V2 LP tokens through PinkLock V2. The following details are project-reported, not independently verified or live on-chain balances.</p>
+            <div class="grid">
+                <div class="stat"><strong>577.5916</strong><span>Reported LP tokens locked (approx.)</span></div>
+                <div class="stat"><strong>12 months</strong><span>Reported lock duration</span></div>
+                <div class="stat"><strong>30 Nov 2027</strong><span>Reported unlock date (exact time unverified)</span></div>
+                <div class="stat"><strong>PinkLock V2</strong><span>Reported lock provider</span></div>
+            </div>
+            <div class="panel">
+                <h3>Verify LP custody</h3>
+                <p>Reported lock owner: Liquidity Safe (2-of-3 multisig). Inspect the pair token holders and transfers on BscScan. The specific lock transaction, lock ID, beneficiary, exact unlock timestamp and percentage of total LP supply locked have not been independently verified for this update.</p>
+                <div class="actions">
+                    <a class="small-btn" href="https://bscscan.com/token/0x7b3d06bf0fc7ea745403af067fcd61dd346272a1#balances" target="_blank" rel="noopener noreferrer">Inspect LP Holders ↗</a>
+                    <a class="small-btn" href="https://bscscan.com/address/0x41C889c86E3030C112cF21D9Ecb3846166Fe094F" target="_blank" rel="noopener noreferrer">Inspect Liquidity Safe ↗</a>
+                </div>
+                <p class="notice">An LP lock is not a token vesting lock or a security audit. It does not guarantee price stability, sufficient liquidity or protection against losses. Newly minted LP may remain unlocked. No independent security audit has been completed.</p>
+            </div>
+        </section>
+
         <section id="utility">
 
             <div class="tag">ECOSYSTEM</div>
@@ -1473,7 +1495,7 @@
                     <p class="small">
 
                         In development.
-                        PancakeSwap V2 pool created and first liquidity expansion completed on November 29, 2026; further liquidity development remains open; internal security review closed within the approved scope.
+                        PancakeSwap V2 pool created and first liquidity expansion completed on November 29, 2026; a subsequent LP lock was reported on November 30, 2026; further liquidity development remains open; internal security review closed within the approved scope.
 
                     </p>
 
@@ -2443,7 +2465,7 @@
 
             </div>
 
-            <article><h3>Security verification record</h3><p>Internal security review administratively closed under the project-approved scope using existing BscScan evidence and reported read-only Mainnet integrity results. At block 136268830 (chain 56), 37/37 checks passed, including artifact integrity and runtime bytecode matching for the token and all six vesting contracts. No additional transactions or gas were required. Additional analysis and separate explorer checks were waived, not passed. No independent third-party audit was conducted.</p><p>Developer buy and sell tests succeeded on Mainnet according to supplied BscScan receipts. <a href="https://bscscan.com/tx/0x172ed0f93a4910506997df6eccc82bff45ac0b79386127b729afbe05dc0daf93">Buy receipt</a> · <a href="https://bscscan.com/tx/0x314bd85e67c6cce22b41b4088861e87200b4fa82c1245d3915205b39426d1f79">Sell receipt</a> · <a href="https://bscscan.com/block/136268830">Integrity reference block</a>.</p><p>BscScan source verification is not an audit or a guarantee of safety. LP tokens held by the Safe are not time-locked.</p></article>
+            <article><h3>Security verification record</h3><p>Internal security review administratively closed under the project-approved scope using existing BscScan evidence and reported read-only Mainnet integrity results. At block 136268830 (chain 56), 37/37 checks passed, including artifact integrity and runtime bytecode matching for the token and all six vesting contracts. No additional transactions or gas were required. Additional analysis and separate explorer checks were waived, not passed. No independent third-party audit was conducted.</p><p>Developer buy and sell tests succeeded on Mainnet according to supplied BscScan receipts. <a href="https://bscscan.com/tx/0x172ed0f93a4910506997df6eccc82bff45ac0b79386127b729afbe05dc0daf93">Buy receipt</a> · <a href="https://bscscan.com/tx/0x314bd85e67c6cce22b41b4088861e87200b4fa82c1245d3915205b39426d1f79">Sell receipt</a> · <a href="https://bscscan.com/block/136268830">Integrity reference block</a>.</p><p>BscScan source verification is not an audit or a guarantee of safety. See the liquidity security section for the subsequent project-reported LP lock; current lock details require independent verification.</p></article>
 
 
 
@@ -2557,7 +2579,9 @@
                 credentials to anyone claiming
                 to represent CHTC.
 
-                Always verify the official token
+                Never disclose seed phrases or private keys, approve unsolicited wallet requests, or pay unsolicited listing or promotion agents. Verify all offers through official channels.
+
+                 Always verify the official token
                 contract address.
 
             </p>
@@ -2580,7 +2604,7 @@
 
         <p>
 
-            Mainnet V1.5 — Exchange Application Status Edition
+            Mainnet V1.6 — Liquidity Security &amp; Transparency Edition
 
             <br>
 
@@ -2591,6 +2615,7 @@
         <div class="footer-links">
             <a href="#trading">Trading & Liquidity</a>
             <a href="#market-tracking">Market Tracking</a>
+            <a href="#liquidity-security">Liquidity Security</a>
 
             <a href="whitepaper.pdf">
 
