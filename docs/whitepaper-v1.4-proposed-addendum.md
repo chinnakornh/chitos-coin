@@ -18,3 +18,7 @@ Founder-supplied PinkLock details screenshot received 2 December 2026 identifies
 
 ## Direct lock record reference
 Founder supplied [PinkLock BSC record #2120608](https://www.pinksale.finance/pinklock/bsc/record/2120608) on 2 December 2026. The identifier is derived from the URL and associated with the preceding screenshots by the founder. Independent live retrieval and transaction hash verification remain outstanding.
+
+## Lock transaction evidence
+Founder-supplied BscScan transaction screenshot shows Success at block 136635114, 2026-11-30 15:04:51 UTC, with 577.59158205193570506 Cake-LP transferred from Liquidity Safe to PinkLock V2. Transaction hash transcribed from screenshot: 0x937d56c9a361064a3729d70937ad9912e26d0a769bb061813ae517fb4a671e6f. Consistent with PinkLock record #2120608 and prior holder evidence. Independent live retrieval and log-level pair verification remain pending.
+[Transaction receipt](https://bscscan.com/tx/0x937d56c9a361064a3729d70937ad9912e26d0a769bb061813ae517fb4a671e6f)
