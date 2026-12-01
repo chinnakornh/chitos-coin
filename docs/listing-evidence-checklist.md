@@ -15,3 +15,6 @@ CoinGecko: prior rejection reported; do not resubmit solely because time has pas
 
 ## Evidence update — 2 December 2026
 Founder-supplied BscScan holder screenshot shows PinkLock V2 holding 577.5916 LP (100.0000% rounded), with 0.0001 LP displayed at the fee recipient. Near-total locker custody is supported by this snapshot. Individual lock ID, beneficiary, expiry, exact raw balances and independent live verification remain outstanding.
+
+## PinkLock details evidence — 2 December 2026
+Founder-supplied PinkLock details screenshot received 2 December 2026 identifies CHTC/WBNB pair 0x7b3d06bf0fc7ea745403af067fcd61dd346272a1, PancakeSwap, title Chitos Coin Liquidity Lock, 577.5916 LP locked, displayed value USD 68, owner 0x41C889c86E3030C112cF21D9Ecb3846166Fe094F, lock date 2026-11-30 15:04 UTC, unlock date 2027-11-30 09:09 UTC, unlocked amount 0. Consistent with earlier holder screenshot. Lock ID, transaction receipt, raw balances and independent live verification remain outstanding. Displayed USD value is not a live quote or guarantee.
