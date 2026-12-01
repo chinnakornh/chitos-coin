@@ -6,3 +6,5 @@ Manual test cases: official address matches; a different valid address does not 
 
 ## Follow-up
 Founder screenshot confirms deployed page renders. Equivalent comparison logic tested against official mixed-case and lowercase addresses, a different valid address, malformed input and surrounding whitespace; expected results obtained. Actual browser form submission and mobile layout remain unverified.
+
+Founder screenshot confirms actual browser form submission with official token address and expected match message. Negative browser cases and new liquidity reference checker remain unverified in browser.
