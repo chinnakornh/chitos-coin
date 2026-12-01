@@ -1,5 +1,5 @@
 import {mkdir,writeFile} from 'node:fs/promises';
-const token='0x5ab5c557c2eb29fc1c3642b31345049f0dc31208',pair='0x7b3d06bf0fc7ea745403af067fcd61dd346272a1',locker='0x407993575c91ce7643a4d4ccac9a98c36ee1bbe',safe='0x41c889c86e3030c112cf21d9ecb3846166fe094f',wbnb='0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c';
+const token='0x5ab5c557c2eb29fc1c3642b31345049f0dc31208',pair='0x7b3d06bf0fc7ea745403af067fcd61dd346272a1',locker='0x407993575c91ce7643a4d4ccacc9a98c36ee1bbe',safe='0x41c889c86e3030c112cf21d9ecb3846166fe094f',wbnb='0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c';
 const hash='0x937d56c9a361064a3729d70937ad9912e26d0a769bb061813ae517fb4a671e6f';
 const out={timestamp:new Date().toISOString(),rpc:{},market:{}};
 async function json(url,options={}){const r=await fetch(url,{...options,signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('HTTP '+r.status);return r.json();}
