@@ -12,3 +12,6 @@ Project documentation, not an independent audit.
 | Independent audit | Not completed | Obtain scope and quotation before any paid engagement |
 
 Do not publish private keys, recovery phrases, credentials or signer device details. No transactions are required to collect public evidence. No security guarantee is implied.
+
+## LP holder evidence — 2 December 2026
+Founder-supplied BscScan screenshot displays PinkLock V2 577.5916 LP (100.0000% rounded), Fee To Address 0.0001 LP, null address 0.0000 LP. Supports near-total locker custody, not individual lock terms. Exact lock ID, beneficiary, expiry and raw balances remain outstanding. Screenshot crop does not show pair address or block; context is the requested CHTC pair holder page.
