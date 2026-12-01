@@ -22,3 +22,7 @@ Founder supplied [PinkLock BSC record #2120608](https://www.pinksale.finance/pin
 ## Lock transaction evidence
 Founder-supplied BscScan transaction screenshot shows Success at block 136635114, 2026-11-30 15:04:51 UTC, with 577.59158205193570506 Cake-LP transferred from Liquidity Safe to PinkLock V2. Transaction hash transcribed from screenshot: 0x937d56c9a361064a3729d70937ad9912e26d0a769bb061813ae517fb4a671e6f. Consistent with PinkLock record #2120608 and prior holder evidence. Independent live retrieval and log-level pair verification remain pending.
 [Transaction receipt](https://bscscan.com/tx/0x937d56c9a361064a3729d70937ad9912e26d0a769bb061813ae517fb4a671e6f)
+
+
+## RPC custody reconciliation — 2 December 2026
+Public RPC check at BNB Smart Chain block 136863524 (2 December 2026 UTC+7) verified the successful LP transfer from Liquidity Safe to 0x407993575c91ce7643a4d4ccacc9a98c36ee1bbe and recipient balance of 577.591582051935705060 LP against total supply 577.591711008132196337 LP (99.9999% truncated). This verifies custody at that block, not individual lock terms, future custody or an audit. PinkLock UI reports unlock 30 November 2027 09:09 UTC. DEX Screener API returned no pair; current USD valuation remains unverified.
