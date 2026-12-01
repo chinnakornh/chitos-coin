@@ -9,3 +9,6 @@ Initial supply 1 billion CHTC; initial allocations: community 400M, liquidity 20
 
 ## Risk and roadmap
 No independent audit completed. Internal verification scope and waived checks remain distinct. AI development is paused; token payments and redemption remain disabled. Focus on evidence verification, educational community resources and nonfinancial utility exploration. No guaranteed price, return, listing or delivery date.
+
+## Evidence update — 2 December 2026
+Founder-supplied BscScan holder screenshot shows PinkLock V2 holding 577.5916 LP (100.0000% rounded), with 0.0001 LP displayed at the fee recipient. Near-total locker custody is supported by this snapshot. Individual lock ID, beneficiary, expiry, exact raw balances and independent live verification remain outstanding.
