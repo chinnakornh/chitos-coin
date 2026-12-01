@@ -1,0 +1,2 @@
+# Browser verification — 2 December 2026
+Founder-run Playwright report: main website and community HTTP 200; community positive address test true; PinkLock record 2120608 HTTP 200 with 577.5916 LP, expected Safe owner, unlock 2027-11-30 09:09 UTC, unlocked 0. Displayed valuation $0 differs from prior $68; no conclusion about reserves. BscScan token and LP holders and DEX Screener returned HTTP 403 security challenge. No live market or independent on-chain verification established. Browser report supplied by founder; no raw personal data published.
